@@ -1,0 +1,76 @@
+# event|start|end|speaker|中文|English|日本語
+sail|6.0|9.5|Joe|贝尔，我们在海上漂了几天了？|Bell, how many days have we been out here?|ベル、海に出て何日だっけ？
+sail|9.9|11.5|Bell|没数。|Lost count.|数えてない。
+sail|12.0|14.5|Joe|十天。我数了。|Ten. I kept count.|十日だ。俺は数えてた。
+sail|15.0|16.8|Lora|九天半。|Nine and a half.|九日半よ。
+sail|17.6|20.6|Joe|谢谢，舒服多了。|Thanks. I feel much better.|どうも。ずいぶん楽になったよ。
+sail|42.0|45.1|Joe|那老头最好没骗我们。|That old man had better be telling the truth.|あのじいさん、嘘じゃないだろうな。
+sail|45.5|49.3|Bell|他都快死了，骗我们干什么？|He was dying. Why would he lie to us?|死にかけの爺さんが、何で俺たちをだます？
+sail|49.7|53.5|Joe|说不定他这辈子就喜欢骗人。|Maybe he just loved a good lie.|人をだますのが生きがいだったとか。
+sail|54.1|57.9|Lora|那你们两个应该挺聊得来。|You two must have had plenty to talk about.|じゃあ、あんたたち気が合いそうね。
+isle|5.3|9.3|Joe|等等……前面那片云是不是有点不对劲？|Wait… Does that cloud look strange to you?|待てよ……あの雲、なんか変じゃないか？
+isle|10.7|13.3|Lora|这片云不正常。|That’s no ordinary cloud.|あれは普通の雲じゃない。
+isle|14.2|16.0|Bell|能进去吗？|Can we get in?|入れるか？
+isle|16.5|20.4|Lora|能。能不能出来就不好说了。|In, yes. Getting out is another story.|入れるわ。出てこられるかは別だけど。
+isle|27.0|32.6|Bell|那就从南湾进去。你守着船，情况不对，我们立刻撤。|South bay, then. Stay with the ship. At the first sign of trouble, we’re out.|南の入り江から行く。船を頼む。何かあったらすぐ引き返すぞ。
+isle|33.0|35.0|Lora|二十分钟。|Twenty minutes.|二十分よ。
+isle|35.5|37.6|Joe|包括爬山？|That includes the climb?|山登りも込みか？
+isle|38.3|40.5|Lora|十九分钟了。|Nineteen now.|あと十九分。
+orders|0.2|3.7|Lora|这地方不能久留。我得看着船。|We can’t stay here long. I’ll watch the ship.|長居はできないわ。船は私が見てる。
+orders|4.0|5.8|Bell|乔，跟我来。|Joe, with me.|ジョー、ついてこい。
+orders|6.2|8.1|Joe|好的，贝尔。|Aye, Bell.|了解、ベル。
+orders|8.5|10.2|Bell|叫我船长。|It’s Captain.|船長と呼べ。
+orders|10.8|12.7|Joe|好的，贝尔。|Aye, Bell.|了解、ベル。
+orders|13.1|15.8|Lora|你们两个能不能快点？|Could you two get a move on?|二人とも、早くしてくれる？
+ruins|0.3|3.9|Guard|别让他们靠近遗迹！船长要的是罗盘！|Keep them away from the ruins! The captain wants that compass!|遺跡に近づけるな！ 船長の狙いは羅針盤だ！
+ruins|4.1|6.9|Joe|听见没？冲着罗盘来的。|Hear that? They’re after the compass.|聞いたか？ 連中も羅針盤が目当てだ。
+ruins|7.1|9.4|Bell|那就别让他们拿到。|Then don’t let them have it.|なら、渡すわけにはいかないな。
+relic|0.8|2.6|Joe|它坏了？|Is it broken?|壊れたか？
+relic|2.9|4.6|Bell|希望没有。|I hope not.|だと困る。
+relic|5.1|7.8|Joe|贝尔……你听见了吗？|Bell… Did you hear that?|ベル……今の、聞こえたか？
+relic|8.1|10.6|Bell|拿着刀。我们走。|Get your blade. Let’s go.|剣を持て。行くぞ。
+contact|0.1|2.7|Lora|追上来了！抓紧！|They’re gaining on us! Hold on!|追いつかれる！ つかまって！
+contact|2.9|4.7|Bell|乔，备炮！|Joe, ready the guns!|ジョー、砲撃用意！
+contact|4.9|6.7|Joe|来了，船长！|Aye, Captain!|任せろ、船長！
+flank|0|2.6|Lora|右舷！他们想包抄我们！|Starboard! They’re closing in on both sides!|右舷！ 挟み撃ちにする気よ！
+loaded|0|1.85|Joe|装好了，船长！|Loaded, Captain!|装填完了、船長！
+direct|0|1.45|Joe|漂亮！|Nice shot!|やるな！
+struck|0|2.6|Lora|船可经不起你们这么折腾！|This ship can’t take much more of that!|これ以上やられたら船がもたないわよ！
+finish|0|1.65|Bell|再来一轮！|One more volley!|もう一斉射だ！
+victory|0|1.7|Joe|就这点本事？|That all you’ve got?|もう終わりか？
+shares|0|1.67|Joe|等回去了，这次我要分三成。|I want thirty percent when we get back.|帰ったら俺の取り分は三割な。
+shares|1.73|2.52|Bell|一成。|Ten.|一割だ。
+shares|2.63|3.91|Joe|你还真是个海盗。|You really are a pirate.|さすが海賊だな。
+flag|0|2.55|Lora|……是红胡子的船。|…It’s Redbeard’s ship.|……赤ひげの船よ。
+flag|3|4.55|Joe|船长？|Captain?|船長？
+flag|5|6.55|Bell|趴下！|Get down!|伏せろ！
+surface|1.97|3.16|Guard|海里有东西！|Something in the water!|海の中に何かいるぞ！
+surface|3.28|4.96|Guard|那是什么鬼东西？！|What the hell is that?!|何だ、あの化け物は！？
+surface|5.12|6.32|Joe|……贝尔？|…Bell?|……ベル？
+surface|6.44|8.47|Lora|贝尔，你听得见我们吗？|Bell, can you hear us?|ベル、私たちの声、聞こえる？
+surface|8.6|10.16|Bell|听得见。抓紧了。|I hear you. Hold on.|聞こえてる。つかまれ。
+surface|10.28|11.57|Joe|我的老天……|Good Lord…|うそだろ……
+surface|11.69|13.14|Chief|开炮！所有火炮！|Fire! All guns!|撃て！ 一斉射撃だ！
+surface|13.24|14.41|Lora|小心右边！|On your right!|右、気をつけて！
+counter|0|1.95|Joe|贝尔！把那艘船给我拆了！|Bell! Tear that ship apart!|ベル！ あの船、ぶっ壊せ！
+first_hit|0|1.86|Joe|哈哈！你们也有今天！|Ha! How do you like it?|ハハッ！ ざまあみろ！
+hull|0|1.50|Guard|船体撑不住了！|The hull’s giving way!|船体がもたない！
+hurt|0|1.47|Lora|贝尔！没事吧？|Bell! You okay?|ベル！ 大丈夫？
+heavy|0|1.77|Joe|等等！让我先抓稳！|Wait! Let me get a grip!|待て！ つかまらせろ！
+abandon|0|1.42|Chief|撤退！快撤退！|Fall back! Now!|撤退だ！ 急げ！
+settled|0|1.59|Joe|这下扯平了。|Now we’re even.|これでおあいこだ。
+adrift|0.08|2.14|Joe|贝尔……你还能变回来吧？|Bell… you can change back, right?|ベル……元に戻れるよな？
+adrift|2.24|3.33|Bell|应该能。|I think so.|たぶん。
+adrift|3.43|4.35|Joe|应该？|You think?|たぶん？
+adrift|4.46|6.61|Lora|先别管那个了。我们的船没了。|That can wait. Our ship’s gone.|それは後。船がなくなったわ。
+adrift|6.72|8.44|Joe|……那咱们怎么回家？|…So how do we get home?|……じゃあ、どうやって帰るんだ？
+adrift|8.57|10.44|Bell|等等，我好像还能做点别的。|Wait. I think I can do something else.|待て。まだ何かできそうだ。
+adrift|10.53|11.99|Lora|贝尔，你想干什么？|Bell, what are you doing?|ベル、何する気？
+adrift|12.06|12.97|Bell|抓紧。|Hold on.|つかまれ。
+change|0.03|2.1|Joe|等等，你又要干什么？！|Wait! What are you doing now?!|待て、今度は何だよ！？
+takeoff|0|1.51|Lora|乔！抓紧！|Joe! Hang on!|ジョー！ つかまって！
+takeoff|1.68|3.48|Joe|你还会飞？！|You can fly, too?!|飛べるのかよ！？
+sun|0|2.32|Joe|……这可比坐船快多了。|…This sure beats sailing.|……船よりずっと速いな。
+sun|2.55|4.93|Lora|贝尔，往西。你飞反了。|West, Bell. You’re going the wrong way.|ベル、西よ。反対に飛んでるわ。
+sun|5.04|6.72|Bell|遵命，航海士。|Aye aye, Navigator.|了解、航海士殿。
+home|0.84|3.87|Joe|说起来，咱们是不是不用买新船了？|So… does this mean we don’t need a new ship?|なあ、もう新しい船、買わなくていいんじゃないか？
